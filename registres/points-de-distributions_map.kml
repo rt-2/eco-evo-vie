@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Placemark>
+<name>Siège Social</name>
+<description>
+<h3>Description</h3>
+Siège social des acivitées de Éco Évo Vie.<br />
+<h3>Telephone: </h3>
+4384025148<br />
+<h3>Addresse: </h3>
+1288, rue du hameaux, Sainte-Julienne, J0K 2T0<br />
+</description>
+<Point>
+<coordinates>-73.692695,45.974573,0</coordinates>
+</Point>
+</Placemark>
+</kml>
